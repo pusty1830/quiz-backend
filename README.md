@@ -50,8 +50,8 @@ npm install
 ### 3️⃣ Set up environment variables  
 Create a `.env` file in the root:
 ```
+PORT=4000
 MONGO_URI=mongodb://localhost:27017/quizdb
-PORT=5000
 ```
 
 ### 4️⃣ Run the server
